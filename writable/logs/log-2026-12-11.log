@@ -1,0 +1,118 @@
+ERROR - 2026-12-11 10:52:44 --> Unknown column 'articles.id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 331.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(331): mysqli->query('SELECT `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`, COUNT(articles.id) AS article_count
+FROM `tests_categories`
+LEFT JOIN `tests_articles` ON `tests_articles`.`category_id` = `tests_categories`.`id` AND `tests_articles`.`status` = \'published\'
+GROUP BY `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`
+ORDER BY `tests_categories`.`name` ASC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(928): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`, COUNT(articles.id) AS article_count
+FROM `tests_categories`
+LEFT JOIN `tests_articles` ON `tests_articles`.`category_id` = `tests_categories`.`id` AND `tests_articles`.`status` = \'published\'
+GROUP BY `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`
+ORDER BY `tests_categories`.`name` ASC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(845): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`, COUNT(articles.id) AS article_count
+FROM `tests_categories`
+LEFT JOIN `tests_articles` ON `tests_articles`.`category_id` = `tests_categories`.`id` AND `tests_articles`.`status` = \'published\'
+GROUP BY `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`
+ORDER BY `tests_categories`.`name` ASC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1661): CodeIgniter\Database\BaseConnection->query('SELECT `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`, COUNT(articles.id) AS article_count
+FROM `tests_categories`
+LEFT JOIN `tests_articles` ON `tests_articles`.`category_id` = `tests_categories`.`id` AND `tests_articles`.`status` = \'published\'
+GROUP BY `tests_categories`.`id`, `tests_categories`.`name`, `tests_categories`.`slug`
+ORDER BY `tests_categories`.`name` ASC', [], false)
+ 5 SYSTEMPATH\Model.php(256): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\CategoryModel.php(21): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\HomeController.php(23): App\Models\CategoryModel->getAllWithPublishedCounts()
+ 9 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\HomeController->index()
+10 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\HomeController))
+11 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(Object(CodeIgniter\Router\RouteCollection), Object(Config\Cache), true)
+12 SYSTEMPATH\Test\FeatureTestTrait.php(235): CodeIgniter\CodeIgniter->run(Object(CodeIgniter\Router\RouteCollection), true)
+13 SYSTEMPATH\Test\FeatureTestTrait.php(256): NewsAppTest->call('GET', '/', null)
+14 ROOTPATH\tests\feature\NewsAppTest.php(25): NewsAppTest->get('/')
+15 VENDORPATH\phpunit\phpunit\src\Framework\TestCase.php(1548): NewsAppTest->testPublicHomeShowsPublishedAndHidesDraft()
+16 VENDORPATH\phpunit\phpunit\src\Framework\TestCase.php(686): PHPUnit\Framework\TestCase->runTest()
+17 VENDORPATH\phpunit\phpunit\src\Framework\TestRunner.php(106): PHPUnit\Framework\TestCase->runBare()
+18 VENDORPATH\phpunit\phpunit\src\Framework\TestCase.php(516): PHPUnit\Framework\TestRunner->run(Object(NewsAppTest))
+19 VENDORPATH\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+20 VENDORPATH\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+21 VENDORPATH\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+22 VENDORPATH\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+23 VENDORPATH\phpunit\phpunit\src\TextUI\Application.php(204): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+24 VENDORPATH\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application->run([...])
+DEBUG - 2026-12-11 10:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:53:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:53:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:53:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:53:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:57:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 10:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:28:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:29:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:44:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 11:44:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:34:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:34:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:36:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:37:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 12:37:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 14:53:25 --> CSRF token verified.
+INFO - 2026-12-11 14:53:26 --> CSRF token verified.
+INFO - 2026-12-11 14:53:26 --> CSRF token verified.
+INFO - 2026-12-11 14:53:26 --> CSRF token verified.
+DEBUG - 2026-12-11 14:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 14:53:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 14:53:28 --> CSRF token verified.
+DEBUG - 2026-12-11 14:53:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 14:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 14:53:29 --> CSRF token verified.
+DEBUG - 2026-12-11 14:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 14:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 14:53:29 --> CSRF token verified.
+DEBUG - 2026-12-11 14:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 14:58:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:01:30 --> CSRF token verified.
+INFO - 2026-12-11 16:01:31 --> CSRF token verified.
+INFO - 2026-12-11 16:01:31 --> CSRF token verified.
+INFO - 2026-12-11 16:01:31 --> CSRF token verified.
+DEBUG - 2026-12-11 16:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:01:33 --> CSRF token verified.
+DEBUG - 2026-12-11 16:01:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:01:34 --> CSRF token verified.
+DEBUG - 2026-12-11 16:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:01:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:01:35 --> CSRF token verified.
+DEBUG - 2026-12-11 16:01:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:09:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:11:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:24:16 --> CSRF token verified.
+INFO - 2026-12-11 16:24:17 --> CSRF token verified.
+INFO - 2026-12-11 16:24:17 --> CSRF token verified.
+INFO - 2026-12-11 16:24:17 --> CSRF token verified.
+DEBUG - 2026-12-11 16:25:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:26:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:30:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:30:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:40:38 --> CSRF token verified.
+INFO - 2026-12-11 16:40:38 --> CSRF token verified.
+INFO - 2026-12-11 16:40:38 --> CSRF token verified.
+INFO - 2026-12-11 16:40:38 --> CSRF token verified.
+DEBUG - 2026-12-11 16:41:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:41:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-12-11 16:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-12-11 16:46:24 --> CSRF token verified.
+INFO - 2026-12-11 16:46:25 --> CSRF token verified.
+INFO - 2026-12-11 16:46:25 --> CSRF token verified.
+INFO - 2026-12-11 16:46:25 --> CSRF token verified.
